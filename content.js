@@ -26,6 +26,7 @@ const MENU=[
  {label:"Home",id:"home"},
  {label:"About",id:"about",sub:[["Founding president","founding"],["International status","international"],["Website team","team"]]},
  {label:"Council",url:"https://www.vvjire.in/automation-studio/ilcs"},
+ {label:"Council 2",id:"council2"},
  {label:"Awards",id:"awards",sub:[["Call for nominations","nominations"]]},
  {label:"Membership",id:"membership"},
  {label:"Gallery",id:"gallery",sub:[["Past conferences","g-conf"],["Posters won","g-posters"],["Image contest","g-contest"]]},
@@ -166,6 +167,7 @@ international:{title:"International status",html:`
 <a class="btn" style="margin-left:0" target="_blank" rel="noopener" href="https://www.ilcsoc.org/Affiliated-Societies/">Affiliated societies, ilcsoc.org</a>`},
 
 team:{title:"Website team",type:"team"},
+council2:{title:"Council 2",html:""},
 awards:{title:"Awards",type:"awards"},
 
 nominations:{title:"Call for nominations",html:`
@@ -198,3 +200,20 @@ contact:{title:"Contact",html:`
 <div class="card"><h3>Prof. C. V. Yelamaggad</h3><p class="r">Vice President</p><p>CeNS, Bengaluru<br><a href="mailto:yelamaggad@cens.res.in">yelamaggad@cens.res.in</a></p></div>
 </div>`}
 };
+
+const COUNCIL2=[
+ {n:"Prof. Sandeep Kumar",r:"President",img:"images/council/sandeepK.jpg",e:"skumar.sandeep@gmail.com",
+  inst:"Raman Research Institute (RRI) / NMIT, Bengaluru",
+  bio:[
+   "Prof. Sandeep Kumar is an internationally acclaimed chemist and one of the foremost authorities on discotic liquid crystals, columnar mesophases, and supramolecular soft materials. After earning his Ph.D. from Banaras Hindu University, he spent decades shaping India’s liquid crystal chemistry program at the Raman Research Institute (RRI), Bengaluru, and continues his academic leadership at Nitte Meenakshi Institute of Technology (NMIT), Bengaluru.",
+   "His research bridges synthetic organic chemistry and soft-matter physics, pioneering novel discotic mesogens, liquid-crystal–nanoparticle composites, and self-assembled organic semiconductors designed for photovoltaics, light-emitting diodes, and molecular electronics."
+  ],
+  tags:["Discotic Liquid Crystals","Columnar Mesophases","Organic Photovoltaics","LC Nanocomposites","Supramolecular Chemistry"],
+  hl:[
+   "President of the Indian Liquid Crystal Society (ILCS), guiding national scientific conferences and society governance.",
+   "Consistently ranked among Stanford/Elsevier World’s Top 2% Scientists and Top 0.05% global scholars in Liquid Crystals.",
+   "Author of foundational monographs and over 140 peer-reviewed papers on discotic and unconventional liquid crystals.",
+   "Serves in senior editorial leadership for international chemistry and soft-materials journals."
+  ],
+  links:[["Biography","https://wwws.rri.res.in/htmls/library/imprints_collection/bios/sandeepkumar.html"],["Google Scholar","https://scholar.google.com/citations?user=AI_wSdAAAAAJ&hl=en"]]}
+];
