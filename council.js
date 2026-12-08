@@ -40,6 +40,17 @@ const MEMBERS=[
   links:[["Biography","https://www.cens.res.in/en/faculty/yelamaggad.html"],["Google Scholar","https://scholar.google.com/citations?hl=en&user=5VXbDioAAAAJ"]]},
  {n:"Prof. S. K. Pal",r:"Secretary",img:"images/council/Shantanu-K.-Pal.jpg",e:"skpal@iisermohali.ac.in",
   inst:"Indian Institute of Science Education and Research (IISER) Mohali",
+  bio:[
+   "Prof. Santanu Kumar Pal (FRSC) is a Professor in the Department of Chemical Sciences at IISER Mohali. Following his M.Sc. from the University of Calcutta and Ph.D. in complex fluids and functionalized soft nanomaterials from the Raman Research Institute, Bengaluru, he carried out postdoctoral research at the University of Wisconsin–Madison, USA.",
+   "At IISER Mohali, his group investigates the entire spectrum from synthetic design of discotic and bent-shaped liquid crystals to charge-transporting thin films and optical liquid-crystal biosensors capable of detecting biomolecular interactions at aqueous interfaces."
+  ],
+  tags:["Liquid Crystal Biosensors","Discotic Semiconductors","Bent-Shaped Mesogens","Aqueous–LC Interfaces","Supramolecular Assemblies"],
+  hl:[
+   "Secretary of the Indian Liquid Crystal Society and Fellow of the Royal Society of Chemistry (FRSC).",
+   "Recipient of the ILCS Silver Medal, CRSI Bronze Medal, INSA Medal for Young Scientists, and NASI Young Scientist Platinum Jubilee Award.",
+   "Editorial Board Member of Liquid Crystals and Associate Editor of Bulletin of Materials Science.",
+   "Co-author of the Cambridge University Press monograph "Liquid Crystal Dimers" and 185+ peer-reviewed articles."
+  ],
   links:[["Biography","https://web.iisermohali.ac.in/faculty/skpal/index.php/profile.html"],["Google Scholar","https://scholar.google.com/citations?user=9t9OSrgAAAAJ&hl=en&oi=ao"]]},
  {n:"Dr. P. Viswanath",r:"Invited Council Member & Treasurer",img:"images/council/viswanath.jpg",e:"viswanath@cens.res.in",
   inst:"Centre for Nano and Soft Matter Sciences (CeNS), Bengaluru",
