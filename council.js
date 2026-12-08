@@ -26,6 +26,17 @@ const MEMBERS=[
   links:[["Biography","https://wwws.rri.res.in/htmls/library/imprints_collection/bios/sandeepkumar.html"],["Google Scholar","https://scholar.google.com/citations?user=AI_wSdAAAAAJ&hl=en"]]},
  {n:"Prof. C.V. Yelamaggad",r:"Vice President",img:"images/council/yelamaggad.jpg",e:"yelamaggad@cens.res.in",
   inst:"Centre for Nano and Soft Matter Sciences (CeNS), Bengaluru",
+  bio:[
+   "Prof. Channabasaveshwar V. Yelamaggad is a Senior Scientist and Professor at the Centre for Nano and Soft Matter Sciences (CeNS), Bengaluru. Holding M.Sc. and Ph.D. degrees in Organic Chemistry from Karnatak University, Dharwad, he is internationally celebrated for the molecular design and synthesis of unconventional soft-matter architectures.",
+   "His laboratory has made landmark contributions to bent-core (banana) liquid crystals, chiral mesogens, twist-grain-boundary phases, discotic organogels, and photo-responsive soft materials with electro-optic and sensing functionalities."
+  ],
+  tags:["Bent-Core Liquid Crystals","Chiral Mesogens","Molecular Organogels","Twist Grain Boundary Phases","Functional Soft Matter"],
+  hl:[
+   "Vice President of the Indian Liquid Crystal Society and recipient of the prestigious ILCS Gold Medal.",
+   "Fellow of the Royal Society of Chemistry (FRSC) and Karnataka Science and Technology Academy (KSTA).",
+   "Recipient of the CRSI Bronze Medal, MRSI Medal, Society of Materials Chemistry Silver Medal, and Dr. Raja Ramanna State Award.",
+   "Appointed Dr. T. M. A. Pai Endowment Chair in Advanced Functional Materials."
+  ],
   links:[["Biography","https://www.cens.res.in/en/faculty/yelamaggad.html"],["Google Scholar","https://scholar.google.com/citations?hl=en&user=5VXbDioAAAAJ"]]},
  {n:"Prof. S. K. Pal",r:"Secretary",img:"images/council/Shantanu-K.-Pal.jpg",e:"skpal@iisermohali.ac.in",
   inst:"Indian Institute of Science Education and Research (IISER) Mohali",
