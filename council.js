@@ -54,7 +54,17 @@ const MEMBERS=[
   links:[["Biography","https://web.iisermohali.ac.in/faculty/skpal/index.php/profile.html"],["Google Scholar","https://scholar.google.com/citations?user=9t9OSrgAAAAJ&hl=en&oi=ao"]]},
  {n:"Dr. P. Viswanath",r:"Invited Council Member & Treasurer",img:"images/council/viswanath.jpg",e:"viswanath@cens.res.in",
   inst:"Centre for Nano and Soft Matter Sciences (CeNS), Bengaluru",
-  links:[["Biography","https://www.cens.res.in/en/faculty/viswanath.html"]]},
+  bio:[
+   "Dr. P. Viswanath is a faculty scientist at the Centre for Nano and Soft Matter Sciences (CeNS), Bengaluru, and serves as Invited Council Member and Treasurer of the Indian Liquid Crystal Society. He oversees the financial stewardship and administrative continuity of the Society’s scientific programs.",
+   "His experimental research explores interfacial soft condensed matter, Langmuir monolayers, spreading and retraction dynamics of smectic liquid-crystal domains, and nanoscale self-assembled optical architectures at air–aqueous interfaces."
+  ],
+  tags:["Interfacial Soft Matter","Langmuir Monolayers","Smectic Domain Dynamics","Nanostructured Films","Optical Soft Materials"],
+  hl:[
+   "Invited Council Member & Treasurer administering the Society’s funds and academic initiatives.",
+   "Recipient of the prestigious Silver Medal from the Indian Liquid Crystal Society (ILCS).",
+   "Published extensively in Soft Matter, ACS Applied Nano Materials, Biophysical Chemistry, and Liquid Crystals."
+  ],
+  links:[["Biography","https://www.cens.res.in/en/faculty/viswanath.html"]]},"
  {n:"Prof. Ravindra Dhar",r:"Member & Past President",img:"images/council/ravindra-dhar.jpg",inst:""},
  {n:"Prof. K. K. Raina",r:"Member",img:"images/council/k-k-raina.jpg",inst:""},
  {n:"Prof. K. A. Suresh",r:"Member",img:"images/council/k-a-suresh.jpg",inst:""},
