@@ -90,7 +90,7 @@ const MEMBERS=[
       "Recognized with Vice Chancellor of the Year honors for excellence in higher education leadership.",
       "Pioneered reverse-mode PDLC architectures and nanoparticle-enhanced liquid crystal display technologies."
    ], 
-   links:[["Biography",]]},
+   links:[["Biography","https://www.msruas.ac.in/about-us/leadership/prof-kuldeep-kumar-raina"]["Google Scholar","https://scholar.google.com/citations?user=_omt7MIAAAAJ&hl=en"]]},
  {n:"Prof. K. A. Suresh",r:"Member",img:"images/council/k-a-suresh.jpg",
    inst:"Centre for Nano and Soft Matter Sciences (CeNS) / former Director, CeNS",
    bio:[
@@ -103,7 +103,7 @@ const MEMBERS=[
       "Emeritus Professor at the Raman Research Institute and Past President of ILCS.",
       "Dedicated science communicator and keynote mentor for national DST-INSPIRE and soft-matter physics programs."
    ],
-   links:[["Biography",]]},
+   links:[["Biography","https://wwws.rri.res.in/htmls/library/imprints_collection/bios/ka_suresh.html"],["Google Scholar",""]]},
  {n:"Prof. Rajiv Manohar",r:"Member",img:"images/council/rajiv-manohar.png",
    inst:"Liquid Crystal Laboratory, Department of Physics, University of Lucknow",
    bio:[
