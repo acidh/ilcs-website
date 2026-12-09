@@ -98,9 +98,12 @@ bio:[
    "A pillar of Indian liquid crystal research, his scientific contributions span bent-core nematic electroconvection, two-dimensional Langmuir monolayers, phase transitions in ultrathin soft-matter films, and optical phenomena in ordered fluids.",
    ],
    tags:["Bent-Core Electroconvection","Langmuir Monolayers","2D Soft-Matter Films","Liquid Crystal Optics","Interfacial Physics"],
-   ht:[]
-
-},
+   ht:[
+      "Former Director and Scientist of Eminence at the Centre for Nano and Soft Matter Sciences (CeNS), Bengaluru.",
+      "Emeritus Professor at the Raman Research Institute and Past President of ILCS.",
+      "Dedicated science communicator and keynote mentor for national DST-INSPIRE and soft-matter physics programs."
+   ],
+links:[["Biography",]]},
  {n:"Prof. Rajiv Manohar",r:"Member",img:"images/council/rajiv-manohar.png",inst:""},
  {n:"Prof. M. B. Pandey",r:"Member",img:"images/council/m-b-pandey.png",inst:""},
  {n:"Prof. A. S. Achalkumar",r:"Member",img:"images/council/a-s-achalkumar.png",inst:""},
