@@ -49,7 +49,7 @@ const MEMBERS=[
    "Secretary of the Indian Liquid Crystal Society and Fellow of the Royal Society of Chemistry (FRSC).",
    "Recipient of the ILCS Silver Medal, CRSI Bronze Medal, INSA Medal for Young Scientists, and NASI Young Scientist Platinum Jubilee Award.",
    "Editorial Board Member of Liquid Crystals and Associate Editor of Bulletin of Materials Science.",
-   "Co-author of the Cambridge University Press monograph "Liquid Crystal Dimers" and 185+ peer-reviewed articles."
+   "Co-author of the Cambridge University Press monograph 'Liquid Crystal Dimers' and 185+ peer-reviewed articles."
    ],
   links:[["Biography","https://web.iisermohali.ac.in/faculty/skpal/index.php/profile.html"],["Google Scholar","https://scholar.google.com/citations?user=9t9OSrgAAAAJ&hl=en&oi=ao"]]},
  {n:"Dr. P. Viswanath",r:"Invited Council Member & Treasurer",img:"images/council/viswanath.jpg",e:"viswanath@cens.res.in",
@@ -143,7 +143,7 @@ const MEMBERS=[
       "Former Postdoctoral Fellow at RIKEN (Japan) and University of Leeds (UK); Life Member of ILCS and CRSI."
    ],
    links:[["Biography","https://iitg.ac.in/chem/page_faculty_profile.php?name=VEVJb0JJR20vTWtaWmNHajZPZWx4QT09"],["Google Scholar","https://scholar.google.com/citations?user=sxzyt94AAAAJ&hl=en"]]},
- {n:"Prof. Manjuladevi V",r:"Member",img:"images/council/manjuladevi.jpg",
+ {n:"Prof. Manjuladevi V",r:"Member",img:"images/council/manjuladevi.jpg",e:"manjula@pilani.bits-pilani.ac.in",
    inst:"Department of Physics, Birla Institute of Technology and Science (BITS), Pilani",
    bio:[
       "Prof. Manjuladevi V is Professor and Head of the Department of Physics at Birla Institute of Technology and Science (BITS), Pilani. She obtained her Ph.D. from the Raman Research Institute, Bengaluru (2004), and completed postdoctoral research at Trinity College Dublin, Ireland, before joining BITS Pilani in 2006.",
