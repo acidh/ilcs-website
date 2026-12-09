@@ -58,10 +58,49 @@ const MEMBERS=[
    "Dr. P. Viswanath is a faculty scientist at the Centre for Nano and Soft Matter Sciences (CeNS), Bengaluru, and serves as Invited Council Member and Treasurer of the Indian Liquid Crystal Society. He oversees the financial stewardship and administrative continuity of the Society’s scientific programs.",
    "His experimental research explores interfacial soft condensed matter, Langmuir monolayers, spreading and retraction dynamics of smectic liquid-crystal domains, and nanoscale self-assembled optical architectures at air–aqueous interfaces."
   ],
+  tags:["Interfacial Soft Matter","Langmuir Monolayers","Smectic Domain Dynamics","Nanostructured Films","Optical Soft Materials"],
+  ht:[
+   "Recipient of the prestigious Silver Medal from the Indian Liquid Crystal Society (ILCS).",
+   "Recipient of the prestigious Silver Medal from the Indian Liquid Crystal Society (ILCS).",
+   "Published extensively in Soft Matter, ACS Applied Nano Materials, Biophysical Chemistry, and Liquid Crystals."
+  ],
   links:[["Biography","https://www.cens.res.in/en/faculty/viswanath.html"]]},
- {n:"Prof. Ravindra Dhar",r:"Member & Past President",img:"images/council/ravindra-dhar.jpg",inst:"Centre of Materials Science, University of Allahabad",},
- {n:"Prof. K. K. Raina",r:"Member",img:"images/council/k-k-raina.jpg",inst:""},
- {n:"Prof. K. A. Suresh",r:"Member",img:"images/council/k-a-suresh.jpg",inst:""},
+ {n:"Prof. Ravindra Dhar",r:"Member & Past President",img:"images/council/ravindra-dhar.jpg",
+   inst:"Centre of Materials Science, University of Allahabad",
+bio:[
+   "Prof. Ravindra Dhar is Professor and Coordinator (Chair) of the Centre of Materials Science at the University of Allahabad, Prayagraj. With over three decades of research and academic mentorship since 1990, he has built one of India’s most productive experimental liquid crystal laboratories.",
+   "His work encompasses broadband dielectric spectroscopy, thermodynamics, and electro-optical characterization of nematic, ferroelectric, antiferroelectric, and twist-grain-boundary liquid crystals, alongside nanocomposites incorporating carbon nanotubes, metallic nanoparticles, and quantum dots.",
+   ],
+   tags:["Dielectric Spectroscopy","Ferroelectric & Antiferroelectric LCs","LC Nanocomposites","Phase Transitions","Electro-Optics"],
+   ht:[
+      "Past President of the Indian Liquid Crystal Society (ILCS) and senior Governing Council Member.",
+      "Authored over 265 peer-reviewed scientific publications in leading international physics and materials journals.",
+      "Coordinator of the Centre of Materials Science, University of Allahabad, mentoring generations of doctoral scholars."
+   ],
+ links:[["Biography",]]},
+ {n:"Prof. K. K. Raina",r:"Member",img:"images/council/k-k-raina.jpg",
+   inst:"M. S. Ramaiah University of Applied Sciences / former VC, DIT University",
+bio:[
+   "Prof. Kuldeep Kumar Raina is a Distinguished Professor and eminent academic administrator serving as Vice Chancellor of M. S. Ramaiah University of Applied Sciences, Bengaluru, following his distinguished tenure as Vice Chancellor of DIT University, Dehradun, and Professor at Thapar University, Patiala.",
+   "In liquid crystal science and device engineering, Prof. Raina has pioneered research in polymer-dispersed liquid crystals (PDLCs), ferroelectric liquid-crystal nanocomposites, dichroic dye-doped display systems, and carbon-nanotube-aligned electro-optic devices.",
+   ],
+   tags:["Polymer-Dispersed LCs","Display Device Physics","Ferroelectric Nanocomposites","Dichroic Dye-Doped LCs","Smart Optical Materials"],
+   ht:[
+      "Vice Chancellor of M. S. Ramaiah University of Applied Sciences and former Vice Chancellor of DIT University.",
+      "Recognized with Vice Chancellor of the Year honors for excellence in higher education leadership.",
+      "Pioneered reverse-mode PDLC architectures and nanoparticle-enhanced liquid crystal display technologies."
+   ], 
+links:[["Biography",]]},
+ {n:"Prof. K. A. Suresh",r:"Member",img:"images/council/k-a-suresh.jpg",
+   inst:"Centre for Nano and Soft Matter Sciences (CeNS) / former Director, CeNS",
+bio:[
+   "Prof. Kattera A. Suresh is a renowned soft-matter physicist who served as Director and Scientist of Eminence at the Centre for Nano and Soft Matter Sciences (CeNS), Bengaluru, and holds an Emeritus Professorship at the Raman Research Institute (RRI).",
+   "A pillar of Indian liquid crystal research, his scientific contributions span bent-core nematic electroconvection, two-dimensional Langmuir monolayers, phase transitions in ultrathin soft-matter films, and optical phenomena in ordered fluids.",
+   ],
+   tags:["Bent-Core Electroconvection","Langmuir Monolayers","2D Soft-Matter Films","Liquid Crystal Optics","Interfacial Physics"],
+   ht:[]
+
+},
  {n:"Prof. Rajiv Manohar",r:"Member",img:"images/council/rajiv-manohar.png",inst:""},
  {n:"Prof. M. B. Pandey",r:"Member",img:"images/council/m-b-pandey.png",inst:""},
  {n:"Prof. A. S. Achalkumar",r:"Member",img:"images/council/a-s-achalkumar.png",inst:""},
