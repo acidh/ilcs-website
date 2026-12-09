@@ -67,7 +67,7 @@ const MEMBERS=[
   links:[["Biography","https://www.cens.res.in/en/faculty/viswanath.html"]]},
  {n:"Prof. Ravindra Dhar",r:"Member & Past President",img:"images/council/ravindra-dhar.jpg",
    inst:"Centre of Materials Science, University of Allahabad",
-bio:[
+   bio:[
    "Prof. Ravindra Dhar is Professor and Coordinator (Chair) of the Centre of Materials Science at the University of Allahabad, Prayagraj. With over three decades of research and academic mentorship since 1990, he has built one of India’s most productive experimental liquid crystal laboratories.",
    "His work encompasses broadband dielectric spectroscopy, thermodynamics, and electro-optical characterization of nematic, ferroelectric, antiferroelectric, and twist-grain-boundary liquid crystals, alongside nanocomposites incorporating carbon nanotubes, metallic nanoparticles, and quantum dots.",
    ],
@@ -77,10 +77,10 @@ bio:[
       "Authored over 265 peer-reviewed scientific publications in leading international physics and materials journals.",
       "Coordinator of the Centre of Materials Science, University of Allahabad, mentoring generations of doctoral scholars."
    ],
- links:[["Biography",]]},
+   links:[["Biography",]]},
  {n:"Prof. K. K. Raina",r:"Member",img:"images/council/k-k-raina.jpg",
    inst:"M. S. Ramaiah University of Applied Sciences / former VC, DIT University",
-bio:[
+   bio:[
    "Prof. Kuldeep Kumar Raina is a Distinguished Professor and eminent academic administrator serving as Vice Chancellor of M. S. Ramaiah University of Applied Sciences, Bengaluru, following his distinguished tenure as Vice Chancellor of DIT University, Dehradun, and Professor at Thapar University, Patiala.",
    "In liquid crystal science and device engineering, Prof. Raina has pioneered research in polymer-dispersed liquid crystals (PDLCs), ferroelectric liquid-crystal nanocomposites, dichroic dye-doped display systems, and carbon-nanotube-aligned electro-optic devices.",
    ],
@@ -90,12 +90,12 @@ bio:[
       "Recognized with Vice Chancellor of the Year honors for excellence in higher education leadership.",
       "Pioneered reverse-mode PDLC architectures and nanoparticle-enhanced liquid crystal display technologies."
    ], 
-links:[["Biography",]]},
+   links:[["Biography",]]},
  {n:"Prof. K. A. Suresh",r:"Member",img:"images/council/k-a-suresh.jpg",
    inst:"Centre for Nano and Soft Matter Sciences (CeNS) / former Director, CeNS",
-bio:[
+   bio:[
    "Prof. Kattera A. Suresh is a renowned soft-matter physicist who served as Director and Scientist of Eminence at the Centre for Nano and Soft Matter Sciences (CeNS), Bengaluru, and holds an Emeritus Professorship at the Raman Research Institute (RRI).",
-   "A pillar of Indian liquid crystal research, his scientific contributions span bent-core nematic electroconvection, two-dimensional Langmuir monolayers, phase transitions in ultrathin soft-matter films, and optical phenomena in ordered fluids.",
+   "A pillar of Indian liquid crystal research, his scientific contributions span bent-core nematic electroconvection, two-dimensional Langmuir monolayers, phase transitions in ultrathin soft-matter films, and optical phenomena in ordered fluids."
    ],
    tags:["Bent-Core Electroconvection","Langmuir Monolayers","2D Soft-Matter Films","Liquid Crystal Optics","Interfacial Physics"],
    ht:[
@@ -103,9 +103,33 @@ bio:[
       "Emeritus Professor at the Raman Research Institute and Past President of ILCS.",
       "Dedicated science communicator and keynote mentor for national DST-INSPIRE and soft-matter physics programs."
    ],
-links:[["Biography",]]},
- {n:"Prof. Rajiv Manohar",r:"Member",img:"images/council/rajiv-manohar.png",inst:""},
- {n:"Prof. M. B. Pandey",r:"Member",img:"images/council/m-b-pandey.png",inst:""},
+   links:[["Biography",]]},
+ {n:"Prof. Rajiv Manohar",r:"Member",img:"images/council/rajiv-manohar.png",
+   inst:"Liquid Crystal Laboratory, Department of Physics, University of Lucknow",
+   bio:[
+      "Prof. Rajiv Manohar is a Senior Professor in the Department of Physics at the University of Lucknow, where he heads the Liquid Crystal Laboratory and has served on the faculty since 1996.",
+      "His research explores liquid crystal displays, dielectric relaxation dynamics, and photoluminescence and electro-optical modulation in nematic and ferroelectric liquid crystals doped with quantum dots, metal-oxide nanoparticles, and fluorescent dyes."
+   ],
+   tags:["Liquid Crystal Displays","Quantum-Dot LC Composites","Dielectric Relaxation","Photonic Applications","Dye-Doped Mesogens"],
+   ht:[
+      "Senior Professor and Head of the Liquid Crystal Laboratory at the University of Lucknow.",
+      "Former Secretary of the Indian Liquid Crystal Society, actively contributing to national NCLC organization.",
+      "Widely cited researcher in nanoparticle- and quantum-dot-dispersed liquid crystal electro-optics."
+   ],
+   links:[["Biography",]]},
+ {n:"Prof. M. B. Pandey",r:"Member",img:"images/council/m-b-pandey.png",
+   inst:"University of Allahabad / V. S. S. D. College, Kanpur",
+   bio:[
+      "Prof. Manoj Bhushan Pandey is an experimental soft condensed matter physicist who earned his M.Sc. from Banaras Hindu University and his D.Phil. in Liquid Crystals from the University of Allahabad, followed by a DST BOYSCAST Fellowship at the University of Colorado at Boulder, USA.",
+      "His research investigates chiral smectic liquid crystal sub-phases, topological defects in confined chiral nematics, and dielectric/electro-optic enhancement of display mesogens via carbon nanotubes and quantum dots, alongside active leadership in physics education."
+   ],
+   tags:["Chiral Smectic Sub-Phases","Topological Defects in LCs","SWCNT & QD Composites","Dielectric Spectroscopy","Soft Condensed Matter"],
+   ht:[
+      "Recipient of the ILCS Silver Medal (2020) and DAE-BRNS Young Scientist Award.",
+      "Awarded the prestigious DST BOYSCAST Fellowship at the University of Colorado at Boulder, USA.",
+      "Life Member of NASI, ILCS, and International Liquid Crystal Society, and President of RC-04A of IAPT."
+   ],
+   links:[["Biography",]]},
  {n:"Prof. A. S. Achalkumar",r:"Member",img:"images/council/a-s-achalkumar.png",inst:""},
  {n:"Prof. Manjuladevi V",r:"Member",img:"images/council/manjuladevi.jpg",inst:""}
 ];
