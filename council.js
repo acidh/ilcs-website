@@ -64,7 +64,7 @@ const MEMBERS=[
    "Recipient of the prestigious Silver Medal from the Indian Liquid Crystal Society (ILCS).",
    "Published extensively in Soft Matter, ACS Applied Nano Materials, Biophysical Chemistry, and Liquid Crystals."
   ],
-  links:[["Biography","https://www.cens.res.in/en/faculty/viswanath.html"]]},
+  links:[["Biography","https://www.cens.res.in/en/faculty/viswanath.html"],["Google Scholar",]]},
  {n:"Prof. Ravindra Dhar",r:"Member & Past President",img:"images/council/ravindra-dhar.jpg",
    inst:"Centre of Materials Science, University of Allahabad",
    bio:[
@@ -77,7 +77,7 @@ const MEMBERS=[
       "Authored over 265 peer-reviewed scientific publications in leading international physics and materials journals.",
       "Coordinator of the Centre of Materials Science, University of Allahabad, mentoring generations of doctoral scholars."
    ],
-   links:[["Biography",]]},
+   links:[["Biography",],["Google Scholar","https://scholar.google.com/citations?user=X3N_ntsAAAAJ&hl=en"]]},
  {n:"Prof. K. K. Raina",r:"Member",img:"images/council/k-k-raina.jpg",
    inst:"M. S. Ramaiah University of Applied Sciences / former VC, DIT University",
    bio:[
@@ -130,8 +130,32 @@ const MEMBERS=[
       "Life Member of NASI, ILCS, and International Liquid Crystal Society, and President of RC-04A of IAPT."
    ],
    links:[["Biography",]]},
- {n:"Prof. A. S. Achalkumar",r:"Member",img:"images/council/a-s-achalkumar.png",inst:""},
- {n:"Prof. Manjuladevi V",r:"Member",img:"images/council/manjuladevi.jpg",inst:""}
+ {n:"Prof. A. S. Achalkumar",r:"Member",img:"images/council/a-s-achalkumar.png",
+   inst:"Department of Chemistry & Centre for Sustainable Polymers, IIT Guwahati",
+   bio:[
+      "Prof. Ammathnadu S. Achalkumar is a Professor in the Department of Chemistry and Centre for Sustainable Polymers at the Indian Institute of Technology (IIT) Guwahati. After completing his Ph.D. at the Centre for Soft Matter Research (CeNS), Bengaluru, he held postdoctoral fellowships at the University of Leeds, UK, and RIKEN Advanced Science Institute, Japan.",
+      "His Soft Matter Research Group designs solution-processable discotic and columnar liquid crystals, luminescent π-conjugated mesogens, and green-chemistry organic semiconductors for molecular electronics and light-emitting applications."
+   ],
+   tags:["Discotic & Columnar LCs","Molecular Electronics","Luminescent Mesogens","Sustainable Polymers","Green Chemistry"],
+   ht:[
+      "Associate Editor for Journal of Materials Chemistry C and Materials Advances (Royal Society of Chemistry).",
+      "Leads the Soft Matter Research Group and Outreach Education initiatives at IIT Guwahati.",
+      "Former Postdoctoral Fellow at RIKEN (Japan) and University of Leeds (UK); Life Member of ILCS and CRSI."
+   ],
+   links:[["Biography",]]},
+ {n:"Prof. Manjuladevi V",r:"Member",img:"images/council/manjuladevi.jpg",
+   inst:"Department of Physics, Birla Institute of Technology and Science (BITS), Pilani",
+   bio:[
+      "Prof. Manjuladevi V is Professor and Head of the Department of Physics at Birla Institute of Technology and Science (BITS), Pilani. She obtained her Ph.D. from the Raman Research Institute, Bengaluru (2004), and completed postdoctoral research at Trinity College Dublin, Ireland, before joining BITS Pilani in 2006.",
+      "Her experimental soft condensed matter research focuses on unconventional liquid crystal systems, high-dipole superparaelectric and chiral mesophases, bistable electro-optical switching, and carbon-nanotube-dispersed liquid crystal nanocomposites."
+   ],
+   tags:["Unconventional LCs","Superparaelectric Mesophases","Electro-Optical Switching","CNT–LC Nanocomposites","Experimental Soft Matter"],
+   ht:[
+      "Professor and Head of Department of Physics at BITS Pilani, leading DST/SERB-sponsored soft-matter projects.",
+      "Author of 60+ peer-reviewed international journal articles, 7 book chapters, and patented liquid-crystal innovations.",
+      Active international collaborator and peer reviewer for leading journals including Nature Communications and Nanoscale.
+   ],
+   links:[["Biography",]]},
 ];
 /* ===================== END OF THE MEMBERS LIST ===================== */
 const $=s=>document.querySelector(s);
