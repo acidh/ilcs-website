@@ -116,7 +116,7 @@ const MEMBERS=[
       "Former Secretary of the Indian Liquid Crystal Society, actively contributing to national NCLC organization.",
       "Widely cited researcher in nanoparticle- and quantum-dot-dispersed liquid crystal electro-optics."
    ],
-   links:[["Biography",]]},
+   links:[["Biography","https://udrc.lkouniv.ac.in/department/ViewProfile?EId=271"],["Google Scholar","https://scholar.google.com/citations?user=wBsIozYAAAAJ&hl=en"]]},
  {n:"Prof. M. B. Pandey",r:"Member",img:"images/council/m-b-pandey.png",
    inst:"University of Allahabad / V. S. S. D. College, Kanpur",
    bio:[
@@ -129,7 +129,7 @@ const MEMBERS=[
       "Awarded the prestigious DST BOYSCAST Fellowship at the University of Colorado at Boulder, USA.",
       "Life Member of NASI, ILCS, and International Liquid Crystal Society, and President of RC-04A of IAPT."
    ],
-   links:[["Biography",]]},
+   links:[["Biography","https://vssdcollege.ac.in/faculty/prof-manoj-bhushan-pandey/"],["Google Scholar","https://scholar.google.com/citations?user=TRwqgIUAAAAJ&hl=en"]]},
  {n:"Prof. A. S. Achalkumar",r:"Member",img:"images/council/a-s-achalkumar.png",
    inst:"Department of Chemistry & Centre for Sustainable Polymers, IIT Guwahati",
    bio:[
@@ -142,7 +142,7 @@ const MEMBERS=[
       "Leads the Soft Matter Research Group and Outreach Education initiatives at IIT Guwahati.",
       "Former Postdoctoral Fellow at RIKEN (Japan) and University of Leeds (UK); Life Member of ILCS and CRSI."
    ],
-   links:[["Biography",]]},
+   links:[["Biography","https://iitg.ac.in/chem/page_faculty_profile.php?name=VEVJb0JJR20vTWtaWmNHajZPZWx4QT09"],["Google Scholar","https://scholar.google.com/citations?user=sxzyt94AAAAJ&hl=en"]]},
  {n:"Prof. Manjuladevi V",r:"Member",img:"images/council/manjuladevi.jpg",
    inst:"Department of Physics, Birla Institute of Technology and Science (BITS), Pilani",
    bio:[
@@ -153,9 +153,9 @@ const MEMBERS=[
    ht:[
       "Professor and Head of Department of Physics at BITS Pilani, leading DST/SERB-sponsored soft-matter projects.",
       "Author of 60+ peer-reviewed international journal articles, 7 book chapters, and patented liquid-crystal innovations.",
-      Active international collaborator and peer reviewer for leading journals including Nature Communications and Nanoscale.
+      "Active international collaborator and peer reviewer for leading journals including Nature Communications and Nanoscale."
    ],
-   links:[["Biography",]]},
+   links:[["Biography","https://www.bits-pilani.ac.in/pilani/manjuladevi-v/"],["Google Scholar","https://scholar.google.com/citations?user=wwHKYFQAAAAJ&hl=en"]]},
 ];
 /* ===================== END OF THE MEMBERS LIST ===================== */
 const $=s=>document.querySelector(s);
