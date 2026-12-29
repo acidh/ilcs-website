@@ -1,4 +1,3 @@
-
 /* Engine: you do not need to edit this file. Edit content.js instead. */
 (function(){
 const $=s=>document.querySelector(s);
@@ -12,6 +11,13 @@ const lk=(t,u)=>u?'<a class="btn o" target="_blank" rel="noopener" href="'+u+'">
 const person=p=>'<div class="card cc"><div class="ph">'+img(p.img)+'</div><h3>'+p.n+'</h3><p class="r">'+(p.r||'')+'</p>'+(p.i?'<p>'+p.i+'</p>':'')+(p.e?'<p><a href="mailto:'+p.e+'">'+p.e+'</a></p>':'')+lk('LinkedIn',p.li)+lk('ResearchGate',p.rg)+(p.links||[]).map(x=>lk(x[0],x[1])).join('')+'</div>';
 
 const tbl=(h,r)=>'<div class="tb"><table><tr>'+h.map(x=>'<th>'+x+'</th>').join('')+'</tr>'+r.map(x=>'<tr>'+x.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</table></div>';
+
+/* DATES FOR NEWS: write dates as "2026-11-24" (year-month-day) */
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const dparts=d=>{const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(d||'');return m?{y:m[1],m:MON[+m[2]-1],d:+m[3]}:null};
+const fmt=d=>{const p=dparts(d);return p?p.d+' '+p.m+' '+p.y:(d||'')};
+const isNew=d=>{const t=Date.parse(d);return !isNaN(t)&&Date.now()-t<30*864e5&&Date.now()>=t-864e5};
+const ext=u=>/^https?:/.test(u||'')?' target="_blank" rel="noopener"':'';
 
 /* HEADER MENU */
 const nav=MENU.map(m=>{
