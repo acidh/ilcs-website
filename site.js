@@ -24,7 +24,7 @@ $('#hdr').innerHTML='<div class="wrap top"><a class="brand" href="index.html">'+
 
 $('#mb').onclick=()=>$('#mn').classList.toggle('open');
 
-/* FOOTER */
+/* FOOTER (the website team name is a link to the team page) */
 $('#ft').innerHTML='<div class="wrap"><p>'+SITE.footer+'</p><p>Website designed &amp; developed by <a href="'+href('team')+'">'+TEAM.map(t=>t.n).join(' &amp; ')+'</a></p><div>'+SITE.links.map(x=>'<a href="'+x.l+'">'+x.t+'</a>').join('')+'</div></div>';
 
 /* IMAGE LIGHTBOX */
@@ -40,8 +40,15 @@ document.addEventListener('click',e=>{
  }
 });
 
-/* HOME LIST */
-const li=a=>a.map(x=>'<li><a href="'+x.l+'">'+x.t+'</a><small>'+(x.d||'')+'</small></li>').join('');
+/* HOME LISTS */
+const li=a=>a.map(x=>'<li><a href="'+x.l+'"'+ext(x.l)+'>'+x.t+'</a><small>'+(x.d||'')+'</small></li>').join('');
+const newsLi=a=>a.map(x=>'<li><a href="'+(x.l||href('news'))+'"'+ext(x.l)+'>'+x.t+'</a>'+(x.d?'<small>'+fmt(x.d)+(isNew(x.d)?' · <b class="new">NEW</b>':'')+'</small>':'')+'</li>').join('');
+
+const newsItem=x=>{
+ const p=dparts(x.d);
+ const t=x.l?'<a href="'+x.l+'"'+ext(x.l)+'>'+x.t+'</a>':x.t;
+ return '<div class="nw-i"><div class="nw-d">'+(p?'<b>'+p.d+'</b>'+p.m+' '+p.y:(x.d||''))+'</div><div><h3>'+t+(isNew(x.d)?'<span class="new">NEW</span>':'')+'</h3>'+(x.x?'<p>'+x.x+'</p>':'')+'</div></div>';
+};
 
 /* PAGE RENDERERS */
 const R={
@@ -59,7 +66,9 @@ const R={
 
  awards:()=>'<p>ILCS has instituted various awards and honors recognizing the contribution of eminent researchers working in the area of liquid crystal and related materials research.</p><div class="tabs" id="tabs"></div><div id="tv"></div>',
 
- nclc:()=>'<input class="srch" id="q" placeholder="Search by city, year or name…"><div id="nt"></div>'
+ nclc:()=>'<input class="srch" id="q" placeholder="Search by city, year or name…"><div id="nt"></div>',
+
+ news:()=>'<input class="srch" id="nq" placeholder="Search news…"><div class="tabs" id="nyr"></div><div id="nl"></div>'
 };
 
 /* PAGE INTERACTIONS */
@@ -90,11 +99,35 @@ const A={
 
   d('');
   $('#q').oninput=e=>d(e.target.value.toLowerCase());
+ },
+
+ news(){
+  const yr=x=>dparts(x.d)?dparts(x.d).y:'';
+  const years=[...new Set(NEWS.map(yr).filter(Boolean))].sort().reverse();
+  let Y='All';
+  const draw=()=>{
+   const q=$('#nq').value.toLowerCase();
+   const L=NEWS.filter(x=>(Y==='All'||yr(x)===Y)&&[x.t,x.x].join(' ').toLowerCase().includes(q));
+   $('#nl').innerHTML=L.length?L.map(newsItem).join(''):'<p>No news found.</p>';
+   [...$('#nyr').children].forEach(b=>b.classList.toggle('on',b.textContent===Y));
+  };
+  ['All'].concat(years).forEach(k=>{
+   const b=document.createElement('button');
+   b.textContent=k;
+   b.onclick=()=>{Y=k;draw()};
+   $('#nyr').appendChild(b);
+  });
+  if(!years.length)$('#nyr').style.display='none';
+  $('#nq').oninput=draw;
+  draw();
  }
 };
 
 /* HOME PAGE */
 if(document.body.dataset.home){
+
+ const top=NEWS.slice(0,8),still=top.length<=3,sec=Math.max(14,top.length*4);
+ const nl=newsLi(top);
 
  $('#main').innerHTML=
  '<div class="hero" id="hero"><div class="ov"><h2>'+SITE.name+'</h2><p>'+SITE.tag+'</p></div></div><div class="wrap">'+
@@ -105,9 +138,10 @@ if(document.body.dataset.home){
 
  '<a class="fp" href="'+href('founding')+'" style="text-decoration:none;color:inherit"><div class="ph">'+img(FP.img)+'</div><div><h3 style="margin:0;color:#0a0a55">'+FP.n+'</h3><p class="r">'+FP.r+'</p></div></a>'+
 
- '<div class="cols"><div><h3 class="c1">NEWS</h3><ul class="ls">'+li(NEWS)+'</ul></div><div><h3 class="c2">EVENTS</h3><ul class="ls">'+li(EVENTS)+'</ul></div><div><h3 class="c3">MEMBERSHIP</h3><p>'+SITE.membership+'</p><a class="btn" href="'+href('membership')+'">Join us</a></div></div>'+
-
- '<h2 class="sec">Website designed &amp; developed by</h2><div class="cards">'+TEAM.map(person).join('')+'</div></div>';
+ '<div class="cols">'+
+ '<div><h3 class="c1">NEWS</h3><div class="nws'+(still?' st':'')+'"><ul class="ls" style="animation-duration:'+sec+'s">'+nl+(still?'':nl)+'</ul></div><a class="vall" href="'+href('news')+'">View all news →</a></div>'+
+ '<div><h3 class="c2">EVENTS</h3><ul class="ls">'+li(EVENTS)+'</ul></div>'+
+ '<div><h3 class="c3">MEMBERSHIP</h3><p>'+SITE.membership+'</p><a class="btn" href="'+href('membership')+'">Join us</a></div></div></div>';
 
  const h=$('#hero');
  let i=0;
