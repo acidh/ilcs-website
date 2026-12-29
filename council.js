@@ -65,6 +65,8 @@ const MEMBERS=[
   ],
   links:[["Biography","https://www.cens.res.in/en/faculty/viswanath.html"]]},
  {n:"Prof. Ravindra Dhar",r:"Member & Past President",img:"images/council/ravindra-dhar.jpg",
+  inst:"Centre of Materials Science, University of Allahabad",
+  bio:[
    "Prof. Ravindra Dhar is Professor and Coordinator (Chair) of the Centre of Materials Science at the University of Allahabad, Prayagraj. With over three decades of research and academic mentorship since 1990, he has built one of India’s most productive experimental liquid crystal laboratories.",
    "His work encompasses broadband dielectric spectroscopy, thermodynamics, and electro-optical characterization of nematic, ferroelectric, antiferroelectric, and twist-grain-boundary liquid crystals, alongside nanocomposites incorporating carbon nanotubes, metallic nanoparticles, and quantum dots."
   ],
@@ -102,9 +104,6 @@ const MEMBERS=[
   ],
   links:[["Biography","https://wwws.rri.res.in/htmls/library/imprints_collection/bios/ka_suresh.html"]]},
  {n:"Prof. Rajiv Manohar",r:"Member",img:"images/council/rajiv-manohar.png",
-   ht:[
-      "Senior Professor and Head of the Liquid Crystal Laboratory at the University of Lucknow.",
-      "Former Secretary of the Indian Liquid Crystal Society, actively contributing to national NCLC organization.",
   inst:"Liquid Crystal Laboratory, Department of Physics, University of Lucknow",
   bio:[
    "Prof. Rajiv Manohar is a Senior Professor in the Department of Physics at the University of Lucknow, where he heads the Liquid Crystal Laboratory and has served on the faculty since 1996.",
@@ -227,6 +226,8 @@ function list(){
 function detail(i){
  const m=MEMBERS[i],n=MEMBERS.length,P=MEMBERS[(i+n-1)%n],N=MEMBERS[(i+1)%n];
  document.title=m.n+' · Council · '+SITE.short;
+ const HL=m.hl||m.ht;
+ const links=(m.links||[]).filter(x=>x&&x[1]).map(x=>'<a class="btn o" target="_blank" rel="noopener" href="'+E(x[1])+'">'+E(x[0])+'</a>').join('');
  $('#cw').innerHTML='<div class="dt"><a class="bk" href="#">← All council members</a>'+
  '<div class="mh">'+ph(m)+'<p class="r">'+E(m.r)+'</p><h2 class="nm">'+E(m.n)+'</h2>'+(m.inst?'<p class="in">🏛 '+E(m.inst)+'</p>':'')+'</div>'+
  (m.bio?'<h3 class="mt">Biography</h3>'+m.bio.map(p=>'<p>'+E(p)+'</p>').join(''):'')+
