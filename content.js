@@ -25,8 +25,7 @@ const FP={n:"Professor S. Chandrasekhar, FRS",r:"Founding President",img:"images
 const MENU=[
  {label:"Home",id:"home"},
  {label:"About",id:"about",sub:[["Founding president","founding"],["International status","international"],["Website team","team"]]},
- {label:"Council",url:"https://www.vvjire.in/automation-studio/ilcs"},
- {label:"Council 2",id:"council2"},
+ {label:"Council",id:"council2"},
  {label:"Awards",id:"awards",sub:[["Call for nominations","nominations"]]},
  {label:"Membership",id:"membership"},
  {label:"Gallery",id:"gallery",sub:[["Past conferences","g-conf"],["Posters won","g-posters"],["Image contest","g-contest"]]},
